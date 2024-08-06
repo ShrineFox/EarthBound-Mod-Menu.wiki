@@ -37,7 +37,7 @@ Note: The steps for creating a standalone executable are currently unmaintained 
 
 1. Follow the steps above to build CoilSnake for your system.
 1. Install pyinstaller:
-    - `C:\Python39\python.exe -m -m pip install pyinstaller`
+    - `C:\Python39\python.exe -m pip install pyinstaller`
 1. In the CoilSnake source directory, build the CoilSnake executable:
     - `C:\Python39\python.exe -m setup_exe.py`
 1. Run the output file under the 'dist' directory.
